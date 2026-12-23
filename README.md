@@ -43,7 +43,7 @@ This is not only my list of todo, but (at least imo) a **good** list of todo for
 | <span style="color:orange"><bold>Ew?</bold></span> |  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=CSS&logoColor=FFFFFF" width="69" height="28"> ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=CMake&logoColor=FFFFFF) <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=Rust&logoColor=FFFFFF" width="78" height="28">
 | <span style="color:red"><bold>What is it??</bold></span> | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=TypeScript&logoColor=FFFFFF" width="127" height="28">
 
-## Full project list
+## Full public projects list
 ### awesome-vscodium
 A repository containing my setup for vs codium. Currently outdated
 
