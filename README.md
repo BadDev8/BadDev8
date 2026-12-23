@@ -19,7 +19,7 @@ I'm mainly interested in math and machine learning, but often diverge on other h
 
 I'm currently building:
 * Game of God, an evolution simulator in C++ using [mlpack](https://github.com/mlpack/mlpack) and [SFML](https://github.com/sfml/sfml)
-* MLCXX, an educational library for linalg, neural networks / derivation engine in C++
+* MLCXX, an educational library for math, machine learning and physics in C++
 
 ## Todo
 
